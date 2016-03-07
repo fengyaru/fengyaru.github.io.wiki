@@ -59,16 +59,7 @@ import java.lang.reflect.Array;
 import java.lang.reflect.Constructor;     
 import java.lang.reflect.Field;     
 import java.lang.reflect.Method;     
-    
-    
-/**   
- * Java Reflection Cookbook   
- *   
- * @author Michael Lee   
- * @since 2006-8-23   
- * @version 0.1a   
- */    
-    
+     
 public class Reflection {     
     /**   
      * 得到某个对象的公共属性   
@@ -213,4 +204,6 @@ public class Reflection {
         return Array.get(array,index);     
     }     
 }
+
+
 此代码来源为互联网！
